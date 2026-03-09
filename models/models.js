@@ -14,6 +14,7 @@ const Posts = sequelize.define('posts',{
     p_id:{type:DataTypes.INTEGER, primaryKey: true},
     p_name:{type:DataTypes.STRING, allowNull: true},
     p_theme:{type:DataTypes.STRING, allowNull: true},
+    p_type:{type:DataTypes.STRING, allowNull: true},
     p_img:{type:DataTypes.STRING, allowNull: true}
 },{
     timestamps: false
